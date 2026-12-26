@@ -54,7 +54,7 @@ The OCaml manual also has a definition of [all the values][values], though
 again, that page is mostly useful for reference rather than study.
 -->
 
-OCaml 手册也给出了[全部值][values]的定义，不过同样地，那一页主要是拿来查阅，而不是拿来系统学习的。
+OCaml 手册也给出了[全部值][values]的定义，不过同样地，那一页主要是拿来查阅，而非拿来系统学习的。
 
 [values]: https://ocaml.org/manual/values.html
 
@@ -149,7 +149,7 @@ on floats are written with a dot after them. For example, floating-point
 multiplication is written `*.` not `*`:
 -->
 
-OCaml 刻意不支持运算符重载。对浮点数进行算术运算时，运算符后面都要带一个点。例如，浮点数乘法写作 `*.` 而不是 `*`：
+OCaml 刻意不支持运算符重载。对浮点数进行算术运算时，运算符后面都要带一个点。例如，浮点数乘法写作 `*.` 而非 `*`：
 
 ```{code-cell} ocaml
 3.14 *. 2.
@@ -467,7 +467,7 @@ Later we will develop a more mathematical way of expressing dynamic semantics,
 but for now we'll stick with this more informal style of explanation.
 -->
 
-我们把这些叫做求值规则：它们定义了表达式该如何求值。注意，要描述一个`if` 表达式的求值，需要两条规则：一条针对【守卫|guard】为真时，另一条针对守卫为假时。这里的字母 `v` 用来表示任意 OCaml 值；它同样是一个元变量。之后我们会发展出一种更数学化的方式来表达动态语义，但现在先使用这种相对非正式的说明风格。
+我们把这些叫做求值规则：它们定义了表达式该如何求值。注意，要描述一个`if` 表达式的求值，需要两条规则：一条针对【守卫|Guard】为真时，另一条针对守卫为假时。这里的字母 `v` 用来表示任意 OCaml 值；它同样是一个元变量。之后我们会发展出一种更数学化的方式来表达动态语义，但现在先使用这种相对非正式的说明风格。
 
 <!--
 **Static semantics.** The static semantics of an `if` expression:
@@ -635,7 +635,7 @@ we call `e2` the *body expression*, because that's the body of code in which the
 binding will be in scope.
 -->
 
-和往常一样，`x` 是一个标识符。这些标识符必须以小写字母开头，而不是大写；而且按照惯例，它们通常写作 `snake_case`，而不是 `camelCase`。我们把 `e1`称作绑定表达式，因为它就是被绑定给 `x` 的那个表达式；而把 `e2` 称作主体表达式，因为它是那段绑定处于作用域中的代码主体。
+和往常一样，`x` 是一个标识符。这些标识符必须以小写字母开头，而非大写；而且按照惯例，它们通常写作 `snake_case`，而非 `camelCase`。我们把 `e1`称作绑定表达式，因为它就是被绑定给 `x` 的那个表达式；而把 `e2` 称作主体表达式，因为它是那段绑定处于作用域中的代码主体。
 
 <!--
 **Dynamic semantics.**
@@ -814,7 +814,7 @@ are equivalent up to renaming of variables, which is also called *alpha
 conversion* for historical reasons that are unimportant here.
 -->
 
-这个原则更常见的名字叫做【alpha 等价|alpha equivalence】：两个函数在变量重命名之后仍然等价。而这种重命名，也出于一些此处并不重要的历史原因，被称作【alpha 转换|alpha conversion】。
+这个原则更常见的名字叫做【alpha 等价|Alpha Equivalence】：两个函数在变量重命名之后仍然等价。而这种重命名，也出于一些此处并不重要的历史原因，被称作【alpha 转换|Alpha Conversion】。
 
 <!--
 According to the Principle of Name Irrelevance, these two expressions should be

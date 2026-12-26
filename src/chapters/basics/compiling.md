@@ -240,7 +240,7 @@ Windows. That causes Dune to build a *native* executable rather than a bytecode
 executable.
 -->
 
-注意，Dune 在所有平台上都会使用 `.exe` 扩展名，而不只是 Windows。这样会让 Dune 构建出一个 *原生* 可执行文件，而不是字节码可执行文件。
+注意，Dune 在所有平台上都会使用 `.exe` 扩展名，而不只是 Windows。这样会让 Dune 构建出一个 *原生* 可执行文件，而非字节码可执行文件。
 
 <!--
 Dune will create a directory `_build` and compile our program inside it. That's

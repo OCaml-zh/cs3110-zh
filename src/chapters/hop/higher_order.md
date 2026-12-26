@@ -63,7 +63,7 @@ a function hence is also higher-order in that way.
 -->
 
 函数 `twice` 是高阶的：它的输入 `f` 是一个函数。
-而且&mdash;&mdash;回想一下所有 OCaml 函数实际上只接受单个参数&mdash;&mdash;
+而且——回想一下所有 OCaml 函数实际上只接受单个参数——
 它的输出在技术上是 `fun x -> f (f x)`，所以 `twice` 返回一个函数，因此在这方面也是高阶的。
 
 <!--

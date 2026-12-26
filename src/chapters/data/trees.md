@@ -29,7 +29,7 @@ child node.
 -->
 
 树是一种非常有用的【数据结构|Data Structure】。
-*【二叉树|Binary Tree】*，正如你从 CS 2110 中回忆的那样，
+【二叉树|Binary Tree】，正如你从 CS 2110 中回忆的那样，
 是一个包含一个值和两个子树的【节点|Node】。
 二叉树也可以是空树，我们也用它来表示子节点的缺失。
 
@@ -183,7 +183,7 @@ each node is visited before any of its children, by constructing a list in which
 the values occur in the order in which they would be visited:
 -->
 
-以下是一个计算树的*【前序|Preorder】*遍历的函数，其中每个节点在其任何子节点之前被访问，
+以下是一个计算树的【前序|Preorder】遍历的函数，其中每个节点在其任何子节点之前被访问，
 通过构建一个值按访问顺序出现的列表：
 
 ```{code-cell} ocaml

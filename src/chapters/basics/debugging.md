@@ -352,7 +352,7 @@ The first possibility is probably most useful when you are trying to debug your
 own code, rather than choosing to expose a failed assertion to a client.
 -->
 
-第一种做法大概在你调试自己的代码时最有用，而不是在你想把断言失败直接暴露给调用者的时候。
+第一种做法大概在你调试自己的代码时最有用，而非在你想把断言失败直接暴露给调用者的时候。
 
 <!--
 The third possibility differs from the second only in the name (`Failure`) of

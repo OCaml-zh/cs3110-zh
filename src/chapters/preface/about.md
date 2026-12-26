@@ -186,7 +186,7 @@ installed. To be clear, there's no need to install Jupyter or to use notebooks.
 It's just another way to interact with this textbook beyond reading it.
 -->
 
-嵌有 OCaml 代码单元的页面也可以下载成 Jupyter notebook。要想在你自己的机器上本地运行这些 notebook（而不是在 Binder 的云端运行），你需要先安装 Jupyter。通常最简单的做法是安装 [Anaconda][anaconda]。然后你还需要安装 [OCaml Jupyter][ocaml-jupyter]，而这又要求你已经先装好了 OCaml。说明白一点：你并不一定需要安装 Jupyter，也不一定需要使用 notebook。它只是除了阅读之外，和这本教材交互的另一种方式。
+嵌有 OCaml 代码单元的页面也可以下载成 Jupyter notebook。要想在你自己的机器上本地运行这些 notebook（而非在 Binder 的云端运行），你需要先安装 Jupyter。通常最简单的做法是安装 [Anaconda][anaconda]。然后你还需要安装 [OCaml Jupyter][ocaml-jupyter]，而这又要求你已经先装好了 OCaml。说明白一点：你并不一定需要安装 Jupyter，也不一定需要使用 notebook。它只是除了阅读之外，和这本教材交互的另一种方式。
 
 [md]: https://en.wikipedia.org/wiki/Markdown
 [myst]: https://myst-parser.readthedocs.io/en/latest/

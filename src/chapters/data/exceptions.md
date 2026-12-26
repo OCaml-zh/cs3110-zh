@@ -149,7 +149,7 @@ intended), which is the dynamic semantics of how exceptions are raised and
 handled.
 -->
 
-由于异常只是变体，异常的语法和语义已经由变体的语法和语义涵盖&mdash;&mdash;
+由于异常只是变体，异常的语法和语义已经由变体的语法和语义涵盖——
 有一个例外（双关语），即异常如何被引发和处理的动态语义。
 
 <!--
@@ -333,7 +333,7 @@ continues propagating until the next `try` expression is reached.
 -->
 
 `P` 内部的异常值使用【模式匹配|Pattern Matching】的通常求值规则与提供的模式进行匹配
-&mdash;&mdash;有一个例外（又是双关语）。
+——有一个例外（又是双关语）。
 如果没有模式匹配，则不会在新的异常包中产生 `Match_failure`，
 而是原始异常包 `P` 继续传播直到遇到下一个 `try` 表达式。
 
@@ -368,7 +368,7 @@ value. So the above code will evaluate to `"hd"`.
 注意上面的代码只是一个标准的 `match` 表达式，而非 `try` 表达式。
 它将 `List.hd []` 的值与三个提供的模式进行匹配。
 我们知道，`List.hd []` 会引发包含值 `Failure "hd"` 的异常。
-*【异常模式|Exception Pattern】* `exception (Failure s)` 匹配该值。
+【异常模式|Exception Pattern】 `exception (Failure s)` 匹配该值。
 所以上面的代码将求值为 `"hd"`。
 
 <!--
@@ -460,7 +460,7 @@ chapter.
 -->
 
 注意 `assert_raises` 的第二个参数是一个类型为 `unit -> 'a` 的**函数**，有时称为「thunk」。
-编写这种类型的函数可能看起来很奇怪&mdash;&mdash;唯一可能的输入是 `()`&mdash;&mdash;
+编写这种类型的函数可能看起来很奇怪——唯一可能的输入是 `()`——
 但这是函数式语言中挂起或延迟程序求值的常见模式。
 在这种情况下，我们希望 `assert_raises` 在准备好时对 `List.hd []` 求值。
 如果我们立即对 `List.hd []` 求值，`assert_raises` 将无法检查是否引发了正确的异常。

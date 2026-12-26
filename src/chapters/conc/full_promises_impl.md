@@ -13,9 +13,17 @@ kernelspec:
   name: ocaml-jupyter
 ---
 
+<!--
 # The Full Promises Implementation
+-->
 
+# 完整的期约实现
+
+<!--
 For convenience, here is the entire promises implementation in one executable block:
+-->
+
+为方便起见，这里将完整的期约实现放在一个可执行代码块中：
 
 ```{code-cell} ocaml
 (** A signature for Lwt-style promises, with better names. *)

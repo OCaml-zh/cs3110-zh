@@ -272,7 +272,7 @@ the username in this prompt should be the username you chose back then, not
 `root@...#`. Perhaps you could uninstall Ubuntu and reinstall it.
 -->
 
-如果你的提示符看起来是 `root@...#`，那就说明有问题。你在前面的步骤里有没有为 Ubuntu 创建 Unix 用户名和密码？如果有，那么提示符里显示的用户名应该是你当时选的那个用户名，而不是 `root`。如果你的提示符是 `root@...#`，**不要继续**下面的说明。你可能需要卸载 Ubuntu 再重新安装一次。
+如果你的提示符看起来是 `root@...#`，那就说明有问题。你在前面的步骤里有没有为 Ubuntu 创建 Unix 用户名和密码？如果有，那么提示符里显示的用户名应该是你当时选的那个用户名，而非 `root`。如果你的提示符是 `root@...#`，**不要继续**下面的说明。你可能需要卸载 Ubuntu 再重新安装一次。
 ```
 
 <!--
@@ -380,7 +380,7 @@ not your Windows home directory. By implication, Microsoft also recommends that
 in the guide just linked.
 -->
 
-我们建议你把 OCaml 开发相关的工作文件放在 Ubuntu 的 home 目录里，而不是 Windows 的 home 目录里。顺带一提，Microsoft 在刚才那份指南中其实也表达了类似建议。
+我们建议你把 OCaml 开发相关的工作文件放在 Ubuntu 的 home 目录里，而非 Windows 的 home 目录里。顺带一提，Microsoft 在刚才那份指南中其实也表达了类似建议。
 
 [wsl-fs]: https://docs.microsoft.com/en-us/windows/wsl/filesystems
 
@@ -475,7 +475,7 @@ opam update
 **WSL1.** Hopefully you are running WSL2, not WSL1. But on WSL1, run:
 -->
 
-**WSL1.** 希望你用的是 WSL2，而不是 WSL1。不过如果你确实在用 WSL1，那就运行：
+**WSL1.** 希望你用的是 WSL2，而非 WSL1。不过如果你确实在用 WSL1，那就运行：
 
 ```console
 opam init --bare -a -y --disable-sandboxing
@@ -694,7 +694,7 @@ issues:
   app, not PowerShell or Cmd.
 -->
 
-- **你是不是处在正确的 Unix 提示符里？** 在 Mac 上，请确认你所在的是 Terminal 默认使用的 Unix shell：不要手动再运行 `bash`、`zsh` 或其他命令去切换 shell。在 Windows 上，请确认你打开的是 Ubuntu 应用，而不是 PowerShell 或 Cmd。
+- **你是不是处在正确的 Unix 提示符里？** 在 Mac 上，请确认你所在的是 Terminal 默认使用的 Unix shell：不要手动再运行 `bash`、`zsh` 或其他命令去切换 shell。在 Windows 上，请确认你打开的是 Ubuntu 应用，而非 PowerShell 或 Cmd。
 
 <!--
 - **Is the OPAM environment set?** If utop isn't a recognized command, run
@@ -868,7 +868,7 @@ Let's make sure VS Code's OCaml support is working.
   to a different shell by typing `zsh` or `bash`.
 -->
 
-- 打开一个全新的 Unix shell。**Windows:** 记住这里指的是 Ubuntu，而不是 PowerShell 或 Cmd。**Mac:** 记住你不应该手动输入 `zsh` 或 `bash` 去切换成别的 shell。
+- 打开一个全新的 Unix shell。**Windows:** 记住这里指的是 Ubuntu，而非 PowerShell 或 Cmd。**Mac:** 记住你不应该手动输入 `zsh` 或 `bash` 去切换成别的 shell。
 
 <!--
 - Navigate to a directory of your choice, preferably a subdirectory of your home
@@ -941,7 +941,7 @@ installation. Here's how to proceed:
 - If you're on WSL and VS Code does add syntax highlighting but does not add squiggles as described above, and/or you get an error about "Sandbox initialization failed", then double-check that you see a "WSL" indicator in the bottom left of the VS Code window. If you do, make sure that the "OCaml Platform" extension is installed. If you do not, make sure you installed the "WSL" extension as described above, and that you are launching VS Code from Ubuntu rather than PowerShell or from the Windows GUI.
 -->
 
-- 如果你在 WSL 环境中，VS Code 虽然提供了语法高亮，但没有像上面描述的那样出现波浪线，或者你看到了 「Sandbox initialization failed」 的错误，那么请再次确认 VS Code 窗口左下角是否有 「WSL」 标记。如果有，请确认 「OCaml Platform」 扩展已经安装。如果没有，请确认你已经按前面的说明安装了 「WSL」 扩展，并且你是从 Ubuntu 中启动 VS Code，而不是从 PowerShell 或 Windows 图形界面里启动的。
+- 如果你在 WSL 环境中，VS Code 虽然提供了语法高亮，但没有像上面描述的那样出现波浪线，或者你看到了 「Sandbox initialization failed」 的错误，那么请再次确认 VS Code 窗口左下角是否有 「WSL」 标记。如果有，请确认 「OCaml Platform」 扩展已经安装。如果没有，请确认你已经按前面的说明安装了 「WSL」 扩展，并且你是从 Ubuntu 中启动 VS Code，而非从 PowerShell 或 Windows 图形界面里启动的。
 
 <!--
 **If you're still stuck with an issue,** try uninstalling VS Code, rebooting,
@@ -1028,6 +1028,6 @@ Enter your Cornell NetID email, e.g., `your_netid@cornell.edu`. That will take
 you to Cornell's login site. Use the password associated with your NetID.
 -->
 
-如果你是康奈尔大学的学生，请使用你的 Microsoft 账号登录，而不是 GitHub 账号。输入你的 Cornell NetID 邮箱，例如 `your_netid@cornell.edu`。系统会把你带到康奈尔的登录页面。请使用与你的 NetID 关联的密码登录。
+如果你是康奈尔大学的学生，请使用你的 Microsoft 账号登录，而非 GitHub 账号。输入你的 Cornell NetID 邮箱，例如 `your_netid@cornell.edu`。系统会把你带到康奈尔的登录页面。请使用与你的 NetID 关联的密码登录。
 
 [liveshare]: https://learn.microsoft.com/en-us/visualstudio/liveshare/

@@ -49,7 +49,7 @@ There are a couple possibilities to consider:
    floats or other types.
 -->
 
- - 返回 `min_int`？但这样 `list_max` 将只适用于整数&mdash;&mdash;不适用于浮点数或其他类型。
+ - 返回 `min_int`？但这样 `list_max` 将只适用于整数——不适用于浮点数或其他类型。
 
 <!--
  - Raise an exception? But then the user of the function has to remember to

@@ -39,7 +39,7 @@ let rec sum lst = ...
 
 * 双星号使这个注释会被识别为 OCamldoc 注释。
 
-* 注释中某些部分外面的方括号，表示这些部分在 HTML 中应当以 `typewriter font` 而不是普通字体显示。
+* 注释中某些部分外面的方括号，表示这些部分在 HTML 中应当以 `typewriter font` 而非普通字体显示。
 
 <!--
 Also like Javadoc, OCamldoc supports *documentation tags*, such as `@author`,

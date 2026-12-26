@@ -35,7 +35,7 @@ number. This is how you might define the natural numbers in a mathematical logic
 course, and it leads naturally to the following OCaml type `nat`:
 -->
 
-*【自然数|Natural Number】*要么是*零*，要么是某个其他自然数的*后继*。
+【自然数|Natural Number】要么是*零*，要么是某个其他自然数的*后继*。
 这是你在数理逻辑课程中可能定义自然数的方式，它自然地引出了以下 OCaml 类型 `nat`：
 ```{code-cell} ocaml
 type nat = Zero | Succ of nat

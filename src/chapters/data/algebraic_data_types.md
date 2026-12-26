@@ -115,7 +115,7 @@ particular constructor.
 `shape` 变体类型与我们之前看到的类型相同，它是由一组构造子定义的。
 与之前不同的是，这些构造子携带了额外的数据。
 类型为 `shape` 的每个值都恰好由这些构造子之一形成。
-有时我们称构造子为*【标签|Tag】*，因为它将其携带的数据标记为来自该特定构造子。
+有时我们称构造子为【标签|Tag】，因为它将其携带的数据标记为来自该特定构造子。
 
 <!--
 Variant types are sometimes called *tagged unions*. Every value of the type is
@@ -124,7 +124,7 @@ that the constructor carries. For example, with the `shape` type, every value is
 tagged with either `Point` or `Circle` or `Rect` and carries a value from:
 -->
 
-变体类型有时被称为*【标签联合|Tagged Union】*。
+变体类型有时被称为【标签联合|Tagged Union】。
 该类型的每个值都来自构造子所携带的底层类型的所有值的并集。
 例如，对于 `shape` 类型，每个值都被标记为 `Point`、`Circle` 或 `Rect`，并携带来自以下集合的值：
 
@@ -463,7 +463,7 @@ carry a value that contains an `intlist`. This makes the type `intlist` be
 -->
 
 注意在 `intlist` 的定义中，我们将 `Cons` 构造子定义为携带一个包含 `intlist` 的值。
-这使得类型 `intlist` 是*【递归|Recursive】*的：它是根据自身定义的。
+这使得类型 `intlist` 是【递归|Recursive】的：它是根据自身定义的。
 
 <!--
 Types may be mutually recursive if you use the `and` keyword:
@@ -562,7 +562,7 @@ being like a function, but one that maps types to types, rather than values to
 value.
 -->
 
-这里，`mylist` 是一个*【类型构造子|Type Constructor】*但不是一个类型：
+这里，`mylist` 是一个【类型构造子|Type Constructor】但不是一个类型：
 无法编写类型为 `mylist` 的值。
 但我们可以编写类型为 `int mylist`（例如 `lst3`）和 `string mylist`（例如 `lst_hi`）的值。
 将类型构造子想象成一个函数，但它将类型映射到类型，而非将值映射到值。
@@ -706,7 +706,7 @@ There's another kind of variant in OCaml that supports this kind of programming:
 *polymorphic variants*. Polymorphic variants are just like variants, except:
 -->
 
-OCaml 中有另一种变体支持这种编程方式：*【多态变体|Polymorphic Variant】*。
+OCaml 中有另一种变体支持这种编程方式：【多态变体|Polymorphic Variant】。
 多态变体与普通变体类似，除了：
 
 <!--

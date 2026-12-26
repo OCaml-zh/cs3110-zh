@@ -75,7 +75,7 @@ elements (if any) are called its *tail*.
 【空列表|Empty List】写作 `[]`，读作「nil」，这个名称来自 Lisp。
 给定一个列表 `lst` 和【元素|Element】 `elt`，我们可以通过写 `elt :: lst`，
 将 `elt` 【前置|Prepend】到 `lst`。双冒号运算符读作「cons」，
-这个名称来自 Lisp 中的一个运算符，它用来在内存中【构造|cons】对象。
+这个名称来自 Lisp 中的一个运算符，它用来在内存中【构造|Cons】对象。
 「cons」也可以用作动词，如「我将 cons 一个元素到某个列表」。
 列表的第一个元素通常称为它的【头部|Head】，
 而其余元素（如果有的话）称为它的【尾部|Tail】。
@@ -326,7 +326,7 @@ enough to fit on just one line.
 
 【多行格式|Multi-Line Format】是本书通常会使用的格式，
 因为它有助于人眼更好地理解语法。不过，当代码短到足以放在一行中时，OCaml
-【代码格式化工具|Code Formatting Tool】会将它转换为单行格式|Single-Line Format】。
+【代码格式化工具|Code Formatting Tool】会将它转换为【单行格式|Single-Line Format】。
 
 <!--
 Here's another example of using pattern matching to compute the length of a
@@ -493,7 +493,7 @@ all, there are at least two ways the compiler could implement the above code:
    amount proportionate to the length of `t`.
 
 2. Share the tail list `t` between the old list and the new list, such that the
-   amount of memory in use does not increase&mdash;beyond the one extra piece of
+   amount of memory in use does not increase——beyond the one extra piece of
    memory needed to store `h + 1`.
 -->
 
@@ -503,7 +503,7 @@ all, there are at least two ways the compiler could implement the above code:
    使得正在使用的内存数量增加一个与 `t` 的长度成比例的量。
 
 2. 在旧列表和新列表之间【共享|Share】尾部列表 `t`，
-   使得正在使用的内存数量不会增加&mdash;除了存储 `h + 1` 所需的那一小块额外内存之外。
+   使得正在使用的内存数量不会增加——除了存储 `h + 1` 所需的那一小块额外内存之外。
 
 <!--
 In fact, the compiler does the latter. So there's no need for concern. The

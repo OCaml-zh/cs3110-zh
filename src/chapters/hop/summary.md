@@ -35,8 +35,8 @@ this kind of iteration.
 
 【映射|Map】、【过滤|Filter】、【折叠|Fold】和其他函数式操作
 正被广泛认可为构建计算的优秀方式。
-部分原因在于它们将对【数据结构|Data Structure】的*迭代*
-与在每个【元素|Element】上进行的*计算*【提取|Factor】开来。
+部分原因在于它们将对【数据结构|Data Structure】的**迭代**
+与在每个【元素|Element】上进行的**计算**【提取|Factor】开来。
 Python、Ruby 和 Java 8 等语言现在都支持这种迭代方式。
 
 <!--

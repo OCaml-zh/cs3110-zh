@@ -173,7 +173,7 @@ Define a function that computes the *root mean square* of two
 numbers&mdash;i.e., $\sqrt{(x^2 + y^2) / 2}$. Test your function with `assert`.
 -->
 
-定义一个计算两个数的*均方根*的函数&mdash;&mdash;即 $\sqrt{(x^2 + y^2) / 2}$。用 `assert` 测试你的函数。
+定义一个计算两个数的*均方根*的函数——即 $\sqrt{(x^2 + y^2) / 2}$。用 `assert` 测试你的函数。
 
 <!--------------------------------------------------------------------------->
 {{ ex3 | replace("%%NAME%%", "date fun")}}

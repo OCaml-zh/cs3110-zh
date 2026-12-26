@@ -86,7 +86,7 @@ function in the library because it's so trivial just to cons a pair on.
 -->
 
 因此，关联列表的插入操作是常数时间，查找是线性时间。
-尽管字典肯定有更高效的实现&mdash;&mdash;我们将在本课程后面学习一些&mdash;&mdash;
+尽管字典肯定有更高效的实现——我们将在本课程后面学习一些——
 但对于性能要求不高的小型字典来说，关联列表是一种非常简单且有用的实现。
 OCaml 标准库在 [`List` 模块][list]中有关联列表的函数；
 请在文档中查找 `List.assoc` 及其下方的函数。
